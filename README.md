@@ -8,6 +8,7 @@ The notebooks retain the source cells and explanations from the supplied researc
 
 | Experiment | Notebook | Run in Colab |
 |---|---|---|
+| Original five-shard unlearning (1 vs 3 slices) | [Notebook](notebooks/00-five-shard-unlearning-1-vs-3-slices.ipynb) | [Open in Colab](https://colab.research.google.com/github/Asif0319/BCR-XGBoost-Backdoor-Unlearning/blob/main/notebooks/00-five-shard-unlearning-1-vs-3-slices.ipynb) |
 | Whole-model unlearning (1 vs 3 slices) | [Notebook](notebooks/01-whole-model-unlearning.ipynb) | [Open in Colab](https://colab.research.google.com/github/Asif0319/BCR-XGBoost-Backdoor-Unlearning/blob/main/notebooks/01-whole-model-unlearning.ipynb) |
 | BCR detection and unlearning | [Notebook](notebooks/02-bcr-detection-unlearning.ipynb) | [Open in Colab](https://colab.research.google.com/github/Asif0319/BCR-XGBoost-Backdoor-Unlearning/blob/main/notebooks/02-bcr-detection-unlearning.ipynb) |
 | Integrated BCR-driven unlearning | [Notebook](notebooks/03-bcr-integrated-unlearning.ipynb) | [Open in Colab](https://colab.research.google.com/github/Asif0319/BCR-XGBoost-Backdoor-Unlearning/blob/main/notebooks/03-bcr-integrated-unlearning.ipynb) |
@@ -26,4 +27,4 @@ Open a notebook in Colab and execute its cells in order. The notebooks install d
 
 ## Limitations
 
-These are ongoing controlled research experiments, not a production security tool. Data purification followed by full retraining is distinct from specialized machine unlearning. The earlier sharded experiments and newer iterative RF, KNN, ensemble label and iterative BCR notebooks are not included in this initial release. No dataset or trained models are redistributed.
+These are ongoing controlled research experiments, not a production security tool. Data purification followed by full retraining is distinct from specialized machine unlearning. The newer iterative RF, KNN, ensemble label and iterative BCR notebooks are not included. The original five-shard notebook includes optional backup, download and runtime-resume cells; follow those sections only when needed. No dataset or trained models are redistributed.
